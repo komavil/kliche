@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Capture de l'écran : Windows (GDI + DWM), Linux X11 (x11rb, Rust pur), Linux Wayland (portail
+# xdg-desktop-portal Screenshot par ashpd/zbus, Rust pur). Choix et poids : docs/etude-technique.md.
+[package]
+name = "kliche-capture"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+kliche-core = { path = "../kliche-core" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+x11rb = { version = "0.13", features = ["randr"] }
+ashpd = { version = "0.14", default-features = false, features = ["async-io", "screenshot"] }
+pollster = "0.4"
+
+[target.'cfg(windows)'.dependencies.windows-sys]
+version = "0.61"
+features = [
+  "Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Graphics_Dwm", "Win32_UI_WindowsAndMessaging",
+  "Win32_System_Threading",
+]
+
+[dev-dependencies]
+tempfile = "3"

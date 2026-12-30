@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.0.1-alpha"
+edition = "2024"
+license = "AGPL-3.0-or-later"
+authors = ["Gregory Roche", "Claude Code"]
+
+# Léger et rapide : taille d'abord (opt-level "s", LTO complet, une unité, abort, symboles retirés).
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# Les calculs d'image et l'OCR restent rapides en mode debug (tests, essais).
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.dev]
+debug = 1

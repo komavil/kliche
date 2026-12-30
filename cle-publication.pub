@@ -1,0 +1,4 @@
+# Clé publique minisign de publication de kliche, intégrée au binaire à la construction
+# (crates/kliche-core/src/maj.rs, CLE_PUBLICATION). La clé privée n'est jamais dans ce dépôt.
+untrusted comment: minisign public key BEA84A507C28B8CC
+RWTMuCh8UEqovmEZUnJsuOXrt/Jr2KLNF7RSzWFqG2Tt8VodlGS7+6jn

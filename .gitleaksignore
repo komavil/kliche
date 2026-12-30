@@ -1,0 +1,16 @@
+# --- gitleaks 8.30.1, passe du 2026-12-28 (historique complet + arbre de travail)
+# faux positif : vecteurs de test du masquage automatique (JWT d'exemple, jeton GitLab inventé, en-têtes « BEGIN PRIVATE KEY » sans clé réelle), aucun secret
+# Historique (commit:fichier:règle:ligne) :
+5cefbc28448e8549a8abf8cf6726edb153563b57:crates/kliche-core/src/masque.rs:gitlab-pat:462
+5cefbc28448e8549a8abf8cf6726edb153563b57:crates/kliche-core/src/masque.rs:jwt:459
+5cefbc28448e8549a8abf8cf6726edb153563b57:crates/kliche-core/src/masque.rs:private-key:467
+5cefbc28448e8549a8abf8cf6726edb153563b57:crates/kliche-core/src/masque.rs:private-key:553
+# Arbre de travail (fichier:règle:ligne), sous les deux formes : « gitleaks dir . » depuis l'appli et « gitleaks dir kliche » depuis projets/ :
+crates/kliche-core/src/masque.rs:gitlab-pat:510
+crates/kliche-core/src/masque.rs:jwt:507
+crates/kliche-core/src/masque.rs:private-key:515
+crates/kliche-core/src/masque.rs:private-key:601
+kliche/crates/kliche-core/src/masque.rs:gitlab-pat:510
+kliche/crates/kliche-core/src/masque.rs:jwt:507
+kliche/crates/kliche-core/src/masque.rs:private-key:515
+kliche/crates/kliche-core/src/masque.rs:private-key:601

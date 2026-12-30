@@ -1,0 +1,10 @@
+/target
+/dist/
+/build/
+/.local/
+/kliche-data/
+*.swp
+__pycache__/
+*.key
+*.pem
+.env

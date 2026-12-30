@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Lecture du texte d'une capture, en local (ocrs + rten, Rust pur, alphabet latin), pour le masquage automatique,
+# la recherche dans l'historique et « copier le texte ». Modèles hors du binaire (12,2 Mo, voir src/lib.rs).
+[package]
+name = "kliche-ocr"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+kliche-core = { path = "../kliche-core" }
+ocrs = { version = "0.14", default-features = false, features = ["onnx"] }
+rten = { version = "0.28", default-features = false, features = ["onnx_format"] }
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=kliche
+Comment=Fast screenshots with annotations and automatic masking
+Comment[fr]=Captures d'écran rapides, annotations et masquage automatique
+Exec=kliche
+Icon=kliche
+Terminal=false
+StartupWMClass=kliche
+Categories=Graphics;Utility;
