@@ -12,7 +12,7 @@ Version alpha.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/captures/procedure-fr-dark.png">
-  <img alt="Mode procédure" src="docs/captures/procedure-fr-light.png">
+  <img alt="Mode procédure" src="docs/captures/procedure-fr-dark.png">
 </picture>
 
 ## Téléchargement

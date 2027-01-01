@@ -11,7 +11,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/captures/procedure-en-dark.png">
-  <img alt="Procedure mode" src="docs/captures/procedure-en-light.png">
+  <img alt="Procedure mode" src="docs/captures/procedure-en-dark.png">
 </picture>
 
 ## Download
