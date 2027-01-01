@@ -9,17 +9,17 @@ pub const URL_LICENCE: &str = "https://www.gnu.org/licenses/agpl-3.0.html";
 pub const URL_SOURCE: &str = "https://github.com/komavil/kliche";
 
 const AIDE_FR: [&str; 4] = [
-    "https://komavil.vstudy.eu/fr/kliche/",
-    "https://komavil.vstudy.eu/fr/kliche/prerequis/",
-    "https://komavil.vstudy.eu/fr/manuels/kliche/",
-    "https://komavil.vstudy.eu/fr/kliche/kb/",
+    "https://komavil.eu/fr/kliche/",
+    "https://komavil.eu/fr/kliche/prerequis/",
+    "https://komavil.eu/fr/manuels/kliche/",
+    "https://komavil.eu/fr/kliche/kb/",
 ];
 
 const AIDE_EN: [&str; 4] = [
-    "https://komavil.vstudy.eu/en/kliche/",
-    "https://komavil.vstudy.eu/en/kliche/requirements/",
-    "https://komavil.vstudy.eu/en/manuals/kliche/",
-    "https://komavil.vstudy.eu/en/kliche/kb/",
+    "https://komavil.eu/en/kliche/",
+    "https://komavil.eu/en/kliche/requirements/",
+    "https://komavil.eu/en/manuals/kliche/",
+    "https://komavil.eu/en/kliche/kb/",
 ];
 
 /// Entrées du menu d'aide (libellé dans la langue courante, adresse dans la langue `en`).
@@ -53,8 +53,8 @@ mod tests {
         assert_eq!(fr.map(|l| l.1), AIDE_FR);
         assert_eq!(en.map(|l| l.1), AIDE_EN);
         for (f, e) in fr.iter().zip(en.iter()) {
-            assert!(f.1.starts_with("https://komavil.vstudy.eu/fr/") && f.1.ends_with('/'));
-            assert!(e.1.starts_with("https://komavil.vstudy.eu/en/") && e.1.ends_with('/'));
+            assert!(f.1.starts_with("https://komavil.eu/fr/") && f.1.ends_with('/'));
+            assert!(e.1.starts_with("https://komavil.eu/en/") && e.1.ends_with('/'));
             assert!(f.1.contains("kliche") && e.1.contains("kliche"));
         }
         assert!(en[1].1.ends_with("/requirements/") && fr[1].1.ends_with("/prerequis/"));
