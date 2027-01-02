@@ -5,6 +5,8 @@
   </picture>
 </h1>
 
+**by [Komavil](https://komavil.eu)** · [GitHub](https://github.com/komavil) · [YouTube](https://www.youtube.com/@komavil)
+
 **Screenshots in one shortcut**, with annotations and automatic masking of private data. For Windows and Linux. Alpha version.
 
 [Français](README.fr.md)
