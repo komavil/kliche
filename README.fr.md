@@ -5,6 +5,8 @@
   </picture>
 </h1>
 
+**by [Komavil](https://komavil.eu)** · [GitHub](https://github.com/komavil) · [YouTube](https://www.youtube.com/@komavil)
+
 **La capture d'écran en un raccourci**, avec annotations et masquage automatique des données privées. Pour Windows et Linux.
 Version alpha.
 
